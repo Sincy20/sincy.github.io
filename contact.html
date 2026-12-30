@@ -1,1 +1,79 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SRT Advertising FZE — printing, advertising and branding in the UAE."><title>Contact | SRT Advertising FZE</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body><header class="site-header"><a href="index.html" aria-label="SRT Advertising home"><img class="brand-logo" src="srt-logo.png" alt="SRT Advertising FZE logo"></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="services.html">Services</a><a class="" href="products.html">Products</a><a class="" href="portfolio.html">Portfolio</a><a class="active" href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get a Quote <span>↗</span></a></nav></header><main><section class="page-hero"><div class="eyebrow">SRT ADVERTISING FZE</div><h1>Let's Make It<br><em>Happen.</em></h1><p>Tell us about your project. Send your requirements and our team can get back to you with the next steps.</p></section><section class="section"><div class="two-col"><div><div class="eyebrow">GET IN TOUCH</div><h2>Request a<br><em class="gold">Free Quote.</em></h2><p class="muted">Share the product, size, quantity, material and deadline if available. The more details you provide, the easier it is for us to understand your requirement.</p><div class="contact-details"><div><strong>COMPANY</strong><span>SRT Advertising FZE</span></div><div><strong>LOCATION</strong><span>Umm Al Quwain, UAE</span></div><div><strong>PHONE / WHATSAPP</strong><span>Please add your confirmed business number</span></div><div><strong>EMAIL</strong><span>Please add your confirmed business email</span></div></div></div><form class="form" id="quote-form"><label>Your name<input name="Name" required></label><label>Company name<input name="Company"></label><label>Email<input type="email" name="Email" required></label><label>Phone / WhatsApp<input name="Phone"></label><label>Service required<select name="Service"><option>Choose a service</option><option>Digital Printing</option><option>Offset Printing</option><option>Signage</option><option>Banners & Flags</option><option>Exhibition Stands</option><option>Promotional Materials</option><option>Other</option></select></label><label>Project details<textarea name="Project details" required></textarea></label><button class="btn" type="submit">Send Enquiry ↗</button><p class="muted" style="font-size:10px">The form opens your email app with the enquiry details. Update the destination email in script.js before publishing.</p></form></div></section><section class="contact-band"><div><div class="eyebrow">HAVE A PROJECT IN MIND?</div><h2>Ready to <span style="color:#fff">Print?</span></h2><p>Get in touch for a fast, no-obligation quote on your next project.</p></div><a class="btn dark" href="contact.html">Request a Quote ↗</a></section></main><footer class="footer"><a href="index.html"><img class="brand-logo" src="srt-logo.png" alt="SRT Advertising FZE logo"></a><p>SMART · RELIABLE · TRANSFORMATIVE</p><span>© <span id="year"></span> SRT Advertising FZE.</span></footer><script src="script.js"></script></body></html>
+/* SRT MAIN WEBSITE HEADER */
+
+.site-header {
+  background: #104B37;
+  min-height: 90px;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-bottom: 1px solid rgba(216,166,83,.35);
+}
+
+.site-header .brand-logo {
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.site-header .nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.site-header .nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color .3s ease;
+}
+
+.site-header .nav a:hover,
+.site-header .nav a.active {
+  color: #D8A653;
+}
+
+.site-header .nav a.active {
+  border-bottom: 2px solid #D8A653;
+  padding-bottom: 8px;
+}
+
+.site-header .nav .nav-cta {
+  background: #D8A653;
+  color: #0B3829;
+  padding: 12px 20px;
+  border-radius: 30px;
+}
+
+.site-header .nav .nav-cta:hover {
+  background: #FFFFFF;
+  color: #104B37;
+}
+
+.site-header .menu-toggle {
+  color: #FFFFFF;
+  background: transparent;
+  border: 1px solid #D8A653;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media(max-width: 850px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .site-header .brand-logo {
+    width: 190px;
+  }
+
+  .site-header .nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
