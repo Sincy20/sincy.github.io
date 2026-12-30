@@ -82,7 +82,7 @@ header {
 
 }
 
-nav {
+ /*nav {
 
     display: flex;
 
@@ -114,6 +114,27 @@ nav a.active {
 
     border-bottom: 3px solid #c99a32;
 
+}*/
+    nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #102d24;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 12px 0;
+    letter-spacing: 0.3px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #c99a32;
+    border-bottom: 3px solid #c99a32;
 }
 
 /* HERO */
