@@ -1,114 +1,124 @@
-<!doctype html>
+<!DOCTYPE html>
 
 <html lang="en">
 
 <head>
 
-<meta charset="utf-8">
+<meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="description" content="Contact SRT Advertising FZE for printing, advertising and branding solutions in the UAE.">
 
 <title>Contact | SRT Advertising FZE</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="styles.css">
 
 <style>
 
-/* HEADER - MATCH HOMEPAGE */
+* {
 
-.site-header {
+    margin: 0;
 
-  background: #FFFFFF;
+    padding: 0;
 
-  min-height: 110px;
-
-  padding: 12px 5%;
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: space-between;
-
-  gap: 30px;
-
-  border-bottom: 1px solid #EEEEEE;
+    box-sizing: border-box;
 
 }
 
-.site-header .brand-logo {
+:root {
 
-  width: 260px;
+    --green: #104B37;
 
-  height: auto;
+    --dark: #0B3829;
 
-  display: block;
+    --gold: #D8A653;
 
-}
+    --light: #F7F8F6;
 
-.site-header .nav {
-
-  display: flex;
-
-  align-items: center;
-
-  gap: 30px;
+    --text: #183B2E;
 
 }
 
-.site-header .nav a {
+body {
 
-  color: #252525;
+    font-family: Arial, sans-serif;
 
-  text-decoration: none;
+    color: var(--text);
 
-  font-weight: 600;
-
-  font-size: 15px;
+    background: #FFFFFF;
 
 }
 
-.site-header .nav a:hover,
+/* HEADER - SAME AS HOME PAGE */
 
-.site-header .nav a.active {
+header {
 
-  color: #D8A653;
+    min-height: 110px;
 
-}
+    padding: 15px 5%;
 
-.site-header .nav a.active {
+    display: flex;
 
-  border-bottom: 2px solid #D8A653;
+    justify-content: space-between;
 
-  padding-bottom: 8px;
+    align-items: center;
 
-}
+    background: #fff;
 
-.site-header .nav .nav-cta {
-
-  background: #D8A653;
-
-  color: #172B22;
-
-  padding: 12px 22px;
-
-  border-radius: 30px;
+    gap: 25px;
 
 }
 
-.site-header .nav .nav-cta:hover {
+.logo img {
 
-  background: #104B37;
+    width: 250px;
 
-  color: #FFFFFF;
+    max-width: 100%;
+
+    height: auto;
+
+    display: block;
+
+}
+
+nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: #102d24;
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+    padding: 12px 0;
+
+}
+
+nav a:hover {
+
+    color: #c99a32;
+
+    border-bottom: 3px solid #c99a32;
+
+}
+
+nav a.active {
+
+    color: #c99a32;
+
+    border-bottom: 3px solid #c99a32;
 
 }
 
@@ -116,55 +126,57 @@
 
 .page-hero {
 
-  background: linear-gradient(120deg,#0B3829,#104B37);
+    background: linear-gradient(120deg,#0B3829,#104B37);
 
-  color: #FFFFFF;
+    color: #FFFFFF;
 
-  padding: 65px 6%;
+    padding: 65px 6%;
 
 }
 
 .page-hero .eyebrow {
 
-  color: #D8A653;
+    color: #D8A653;
 
-  letter-spacing: 5px;
+    letter-spacing: 5px;
 
-  font-weight: 700;
+    font-weight: 700;
 
-  font-size: 13px;
+    font-size: 13px;
 
 }
 
 .page-hero h1 {
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: clamp(42px,6vw,65px);
+    font-size: clamp(42px,6vw,65px);
 
-  font-weight: 800;
+    font-weight: 800;
 
-  line-height: 1.1;
+    line-height: 1.1;
 
-  margin: 20px 0;
+    margin: 20px 0;
 
 }
 
 .page-hero h1 em {
 
-  color: #D8A653;
+    color: #D8A653;
 
-  font-style: normal;
+    font-style: normal;
 
 }
 
 .page-hero p {
 
-  max-width: 650px;
+    max-width: 650px;
 
-  font-size: 17px;
+    font-size: 17px;
 
-  color: #E5EEE8;
+    color: #E5EEE8;
+
+    line-height: 1.7;
 
 }
 
@@ -172,69 +184,69 @@
 
 .section {
 
-  padding: 65px 6%;
+    padding: 65px 6%;
 
-  background: #FFFFFF;
+    background: #FFFFFF;
 
 }
 
 .two-col {
 
-  max-width: 1200px;
+    max-width: 1200px;
 
-  margin: auto;
+    margin: auto;
 
-  display: grid;
+    display: grid;
 
-  grid-template-columns: .85fr 1.15fr;
+    grid-template-columns: .85fr 1.15fr;
 
-  gap: 50px;
+    gap: 50px;
 
-  align-items: start;
+    align-items: start;
 
 }
 
 .section .eyebrow {
 
-  color: #B98937;
+    color: #B98937;
 
-  letter-spacing: 4px;
+    letter-spacing: 4px;
 
-  font-size: 13px;
+    font-size: 13px;
 
-  font-weight: 700;
+    font-weight: 700;
 
 }
 
 .section h2 {
 
-  color: #104B37;
+    color: #104B37;
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: 43px;
+    font-size: 43px;
 
-  line-height: 1.15;
+    line-height: 1.15;
 
-  margin: 15px 0;
+    margin: 15px 0;
 
 }
 
 .section h2 em {
 
-  color: #D8A653;
+    color: #D8A653;
 
-  font-style: normal;
+    font-style: normal;
 
 }
 
 .muted {
 
-  color: #68756E;
+    color: #68756E;
 
-  font-size: 15px;
+    font-size: 15px;
 
-  line-height: 1.7;
+    line-height: 1.7;
 
 }
 
@@ -242,55 +254,55 @@
 
 .contact-details {
 
-  margin-top: 30px;
+    margin-top: 30px;
 
 }
 
 .contact-details div {
 
-  padding: 15px 0;
+    padding: 15px 0;
 
-  border-bottom: 1px solid #E5E9E5;
+    border-bottom: 1px solid #E5E9E5;
 
 }
 
 .contact-details strong {
 
-  display: block;
+    display: block;
 
-  color: #104B37;
+    color: #104B37;
 
-  font-size: 12px;
+    font-size: 12px;
 
-  letter-spacing: 2px;
+    letter-spacing: 2px;
 
-  margin-bottom: 5px;
+    margin-bottom: 5px;
 
 }
 
 .contact-details span {
 
-  display: block;
+    display: block;
 
-  color: #303B35;
+    color: #303B35;
 
-  font-size: 16px;
+    font-size: 16px;
 
 }
 
 .contact-details a {
 
-  color: #104B37;
+    color: #104B37;
 
-  text-decoration: none;
+    text-decoration: none;
 
-  font-weight: 600;
+    font-weight: 600;
 
 }
 
 .contact-details a:hover {
 
-  color: #B98937;
+    color: #B98937;
 
 }
 
@@ -298,27 +310,27 @@
 
 .form {
 
-  background: #F7F8F6;
+    background: #F7F8F6;
 
-  padding: 35px;
+    padding: 35px;
 
-  border-radius: 15px;
+    border-radius: 15px;
 
-  border: 1px solid #E9EEE9;
+    border: 1px solid #E9EEE9;
 
 }
 
 .form label {
 
-  display: block;
+    display: block;
 
-  margin-bottom: 18px;
+    margin-bottom: 18px;
 
-  font-size: 14px;
+    font-size: 14px;
 
-  font-weight: 700;
+    font-weight: 700;
 
-  color: #104B37;
+    color: #104B37;
 
 }
 
@@ -328,23 +340,23 @@
 
 .form textarea {
 
-  width: 100%;
+    width: 100%;
 
-  margin-top: 8px;
+    margin-top: 8px;
 
-  padding: 14px;
+    padding: 14px;
 
-  border: 1px solid #D5DDD7;
+    border: 1px solid #D5DDD7;
 
-  border-radius: 7px;
+    border-radius: 7px;
 
-  background: #FFFFFF;
+    background: #FFFFFF;
 
-  color: #26372E;
+    color: #26372E;
 
-  font-family: 'DM Sans',sans-serif;
+    font-family: 'DM Sans',sans-serif;
 
-  font-size: 14px;
+    font-size: 14px;
 
 }
 
@@ -354,59 +366,59 @@
 
 .form textarea:focus {
 
-  outline: none;
+    outline: none;
 
-  border-color: #D8A653;
+    border-color: #D8A653;
 
 }
 
 .form textarea {
 
-  min-height: 120px;
+    min-height: 120px;
 
-  resize: vertical;
+    resize: vertical;
 
 }
 
 .form .btn {
 
-  display: block;
+    display: block;
 
-  width: 100%;
+    width: 100%;
 
-  border: none;
+    border: none;
 
-  background: #104B37;
+    background: #104B37;
 
-  color: #FFFFFF;
+    color: #FFFFFF;
 
-  padding: 16px;
+    padding: 16px;
 
-  border-radius: 7px;
+    border-radius: 7px;
 
-  font-size: 16px;
+    font-size: 16px;
 
-  font-weight: 700;
+    font-weight: 700;
 
-  cursor: pointer;
+    cursor: pointer;
 
-  font-family: inherit;
+    font-family: inherit;
 
 }
 
 .form .btn:hover {
 
-  background: #D8A653;
+    background: #D8A653;
 
-  color: #0B3829;
+    color: #0B3829;
 
 }
 
 .form .muted {
 
-  font-size: 11px;
+    font-size: 11px;
 
-  margin-top: 12px;
+    margin-top: 12px;
 
 }
 
@@ -414,71 +426,77 @@
 
 .contact-band {
 
-  margin: 0 4% 55px;
+    margin: 0 4% 55px;
 
-  padding: 40px 6%;
+    padding: 40px 6%;
 
-  border-radius: 16px;
+    border-radius: 16px;
 
-  display: flex;
+    display: flex;
 
-  justify-content: space-between;
+    justify-content: space-between;
 
-  align-items: center;
+    align-items: center;
 
-  gap: 25px;
+    gap: 25px;
 
-  flex-wrap: wrap;
+    flex-wrap: wrap;
 
-  color: #FFFFFF;
+    color: #FFFFFF;
 
-  background: linear-gradient(120deg,#0B3829,#104B37);
+    background: linear-gradient(120deg,#0B3829,#104B37);
 
 }
 
 .contact-band .eyebrow {
 
-  color: #D8A653;
+    color: #D8A653;
 
-  font-size: 13px;
+    font-size: 13px;
 
-  font-weight: 700;
+    font-weight: 700;
 
-  letter-spacing: 3px;
+    letter-spacing: 3px;
 
 }
 
 .contact-band h2 {
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: 37px;
+    font-size: 37px;
 
-  margin: 10px 0;
+    margin: 10px 0;
 
 }
 
 .contact-band p {
 
-  color: #E5EEE8;
+    color: #E5EEE8;
 
-  font-size: 15px;
+    font-size: 15px;
 
 }
 
 .contact-band .btn {
 
-  background: #D8A653;
+    background: #D8A653;
 
-  color: #0B3829;
+    color: #0B3829;
 
-  padding: 14px 25px;
+    padding: 14px 25px;
 
-  border-radius: 30px;
+    border-radius: 30px;
 
-  text-decoration: none;
+    text-decoration: none;
 
-  font-weight: 700;
+    font-weight: 700;
+
+}
+
+.contact-band .btn:hover {
+
+    background: #FFFFFF;
 
 }
 
@@ -486,143 +504,135 @@
 
 .footer {
 
-  background: #08291E;
+    background: #08291E;
 
-  color: #FFFFFF;
+    color: #FFFFFF;
 
-  text-align: center;
+    text-align: center;
 
-  padding: 35px 20px;
+    padding: 35px 20px;
 
 }
 
 .footer .brand-logo {
 
-  width: 175px;
+    width: 175px;
 
-  height: auto;
+    height: auto;
 
-  margin-bottom: 15px;
+    margin-bottom: 15px;
 
 }
 
 .footer p {
 
-  color: #D8A653;
+    color: #D8A653;
 
-  margin: 8px 0;
+    margin: 8px 0;
 
-  letter-spacing: 2px;
+    letter-spacing: 2px;
 
-  font-size: 12px;
+    font-size: 12px;
 
 }
 
 .footer a {
 
-  color: #FFFFFF;
+    color: #FFFFFF;
 
-  text-decoration: none;
+    text-decoration: none;
 
 }
 
 .footer span {
 
-  font-size: 13px;
+    font-size: 13px;
 
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE - SAME AS HOME PAGE */
 
-@media(max-width:850px) {
+@media (max-width: 900px) {
 
-  .site-header {
+    header {
 
-    flex-wrap: wrap;
+        flex-direction: column;
 
-  }
+    }
 
-  .site-header .brand-logo {
+    nav {
 
-    width: 210px;
+        justify-content: center;
 
-  }
+        gap: 18px;
 
-  .site-header .nav {
+    }
 
-    flex-wrap: wrap;
+    .two-col {
 
-    justify-content: center;
+        grid-template-columns: 1fr;
 
-    gap: 15px;
+        gap: 35px;
 
-  }
-
-  .two-col {
-
-    grid-template-columns: 1fr;
-
-    gap: 35px;
-
-  }
+    }
 
 }
 
-@media(max-width:520px) {
+@media (max-width: 550px) {
 
-  .site-header .brand-logo {
+    .logo img {
 
-    width: 190px;
+        width: 200px;
 
-  }
+    }
 
-  .site-header .nav {
+    nav {
 
-    gap: 12px;
+        gap: 12px;
 
-  }
+    }
 
-  .site-header .nav a {
+    nav a {
 
-    font-size: 12px;
+        font-size: 13px;
 
-  }
+    }
 
-  .page-hero {
+    .page-hero {
 
-    padding: 50px 6%;
+        padding: 50px 6%;
 
-  }
+    }
 
-  .section {
+    .section {
 
-    padding: 45px 6%;
+        padding: 45px 6%;
 
-  }
+    }
 
-  .section h2 {
+    .section h2 {
 
-    font-size: 34px;
+        font-size: 34px;
 
-  }
+    }
 
-  .form {
+    .form {
 
-    padding: 23px;
+        padding: 23px;
 
-  }
+    }
 
-  .contact-band {
+    .contact-band {
 
-    padding: 30px 22px;
+        padding: 30px 22px;
 
-  }
+    }
 
-  .contact-band h2 {
+    .contact-band h2 {
 
-    font-size: 30px;
+        font-size: 30px;
 
-  }
+    }
 
 }
 
@@ -634,36 +644,27 @@
 
 <!-- HEADER -->
 
-<header class="site-header">
+<header>
 
-<a href="index.html" aria-label="SRT Advertising home">
+    <a class="logo" href="index.html">
 
-<img class="brand-logo" src="srt-logo.png" alt="SRT Advertising FZE logo">
+        <img src="srt-logo.png" alt="SRT Advertising FZE">
 
-</a>
+    </a>
 
-<button class="menu-toggle"
+    <nav>
 
-aria-label="Toggle navigation"
+        <a href="index.html">Home</a>
 
-aria-expanded="false">☰</button>
+        <a href="about.html">About</a>
 
-<nav class="nav">
+        <a href="services.html">Services</a>
 
-<a href="index.html">Home</a>
+        <a href="products.html">Products</a>
 
-<a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
 
-<a href="services.html">Services</a>
-
-<a href="products.html">Products</a>
-
-
-<a class="active" href="contact.html">Contact</a>
-
-<a class="nav-cta" href="#quote-form">Get a Quote ↗</a>
-
-</nav>
+    </nav>
 
 </header>
 
@@ -673,23 +674,23 @@ aria-expanded="false">☰</button>
 
 <section class="page-hero">
 
-<div class="eyebrow">SRT ADVERTISING FZE</div>
+    <div class="eyebrow">SRT ADVERTISING FZE</div>
 
-<h1>
+    <h1>
 
-Let's Make It<br>
+        Let's Make It<br>
 
-<em>Happen.</em>
+        <em>Happen.</em>
 
-</h1>
+    </h1>
 
-<p>
+    <p>
 
-Tell us about your project. Send your requirements
+        Tell us about your project. Send your requirements
 
-and our team can get back to you with the next steps.
+        and our team can get back to you with the next steps.
 
-</p>
+    </p>
 
 </section>
 
@@ -697,189 +698,213 @@ and our team can get back to you with the next steps.
 
 <section class="section">
 
-<div class="two-col">
+    <div class="two-col">
 
-<div>
+        <div>
 
-<div class="eyebrow">GET IN TOUCH</div>
+            <div class="eyebrow">GET IN TOUCH</div>
 
-<h2>
+            <h2>
 
-Request a<br>
+                Request a<br>
 
-<em>Free Quote.</em>
+                <em>Free Quote.</em>
 
-</h2>
+            </h2>
 
-<p class="muted">
+            <p class="muted">
 
-Share the product, size, quantity, material and deadline
+                Share the product, size, quantity, material and deadline
 
-if available. The more details you provide, the easier
+                if available. The more details you provide, the easier
 
-it is for us to understand your requirement.
+                it is for us to understand your requirement.
 
-</p>
+            </p>
 
-<div class="contact-details">
+            <div class="contact-details">
 
-<div>
+                <div>
 
-<strong>COMPANY</strong>
+                    <strong>COMPANY</strong>
 
-<span>SRT Advertising FZE</span>
+                    <span>SRT Advertising FZE</span>
 
-</div>
+                </div>
 
-<div>
+                <div>
 
-<strong>LOCATION</strong>
+                    <strong>LOCATION</strong>
 
-<span>Umm Al Quwain, UAE</span>
+                    <span>Umm Al Quwain, UAE</span>
 
-</div>
+                </div>
 
-<div>
+                <div>
 
-<strong>PHONE / WHATSAPP</strong>
+                    <strong>PHONE / WHATSAPP</strong>
 
-<span>
+                    <span>
 
-<a href="tel:+971554790504">
+                        <a href="tel:+971554790504">
 
-+971 55 479 0504
+                            +971 55 479 0504
 
-</a>
+                        </a>
 
-</span>
+                    </span>
 
-</div>
+                </div>
 
-<div>
+                <div>
 
-<strong>EMAIL</strong>
+                    <strong>EMAIL</strong>
 
-<span>
+                    <span>
 
-<a href="mailto:info@srtadvertising.com">
+                        <a href="mailto:info@srtadvertising.com">
 
-info@srtadvertising.com
+                            info@srtadvertising.com
 
-</a>
+                        </a>
 
-</span>
+                    </span>
 
-</div>
+                </div>
 
-<div>
+                <div>
 
-<strong>WHATSAPP ENQUIRIES</strong>
+                    <strong>WHATSAPP ENQUIRIES</strong>
 
-<span>
+                    <span>
 
-<a href="https://wa.me/971554790504" target="_blank" rel="noopener">
+                        <a href="https://wa.me/971554790504"
 
-Chat with our team →
+                           target="_blank"
 
-</a>
+                           rel="noopener">
 
-</span>
+                            Chat with our team →
 
-</div>
+                        </a>
 
-</div>
+                    </span>
 
-</div>
+                </div>
 
-<!-- ENQUIRY FORM -->
+            </div>
 
-<form class="form" id="quote-form">
+        </div>
 
-<label>
+        <!-- ENQUIRY FORM -->
 
-Your name
+        <form class="form" id="quote-form">
 
-<input name="Name" placeholder="Enter your name" required>
+            <label>
 
-</label>
+                Your name
 
-<label>
+                <input name="Name"
 
-Company name
+                       placeholder="Enter your name"
 
-<input name="Company" placeholder="Enter company name">
+                       required>
 
-</label>
+            </label>
 
-<label>
+            <label>
 
-Email
+                Company name
 
-<input type="email" name="Email" placeholder="Enter your email" required>
+                <input name="Company"
 
-</label>
+                       placeholder="Enter company name">
 
-<label>
+            </label>
 
-Phone / WhatsApp
+            <label>
 
-<input name="Phone" type="tel" placeholder="Enter your phone number">
+                Email
 
-</label>
+                <input type="email"
 
-<label>
+                       name="Email"
 
-Service required
+                       placeholder="Enter your email"
 
-<select name="Service" required>
+                       required>
 
-<option value="">Choose a service</option>
+            </label>
 
-<option>Printing Solutions</option>
+            <label>
 
-<option>Digital Printing</option>
+                Phone / WhatsApp
 
-<option>Offset Printing</option>
+                <input name="Phone"
 
-<option>Signage & Displays</option>
+                       type="tel"
 
-<option>Banners & Flags</option>
+                       placeholder="Enter your phone number">
 
-<option>Exhibition Stands</option>
+            </label>
 
-<option>Branding & Promotional Products</option>
+            <label>
 
-<option>Customised Printing</option>
+                Service required
 
-<option>Other</option>
+                <select name="Service" required>
 
-</select>
+                    <option value="">Choose a service</option>
 
-</label>
+                    <option>Printing Solutions</option>
 
-<label>
+                    <option>Digital Printing</option>
 
-Project details
+                    <option>Offset Printing</option>
 
-<textarea name="Project details" placeholder="Tell us about your requirements..." required></textarea>
+                    <option>Signage & Displays</option>
 
-</label>
+                    <option>Banners & Flags</option>
 
-<button class="btn" type="submit">
+                    <option>Exhibition Stands</option>
 
-Send Enquiry ↗
+                    <option>Branding & Promotional Products</option>
 
-</button>
+                    <option>Customised Printing</option>
 
-<p class="muted">
+                    <option>Other</option>
 
-Your enquiry will be prepared through your email app.
+                </select>
 
-</p>
+            </label>
 
-</form>
+            <label>
 
-</div>
+                Project details
+
+                <textarea name="Project details"
+
+                          placeholder="Tell us about your requirements..."
+
+                          required></textarea>
+
+            </label>
+
+            <button class="btn" type="submit">
+
+                Send Enquiry ↗
+
+            </button>
+
+            <p class="muted">
+
+                Your enquiry will be prepared through your email app.
+
+            </p>
+
+        </form>
+
+    </div>
 
 </section>
 
@@ -887,27 +912,27 @@ Your enquiry will be prepared through your email app.
 
 <section class="contact-band">
 
-<div>
+    <div>
 
-<div class="eyebrow">HAVE A PROJECT IN MIND?</div>
+        <div class="eyebrow">HAVE A PROJECT IN MIND?</div>
 
-<h2>Ready to Print?</h2>
+        <h2>Ready to Print?</h2>
 
-<p>
+        <p>
 
-Get in touch for a fast, no-obligation quote
+            Get in touch for a fast, no-obligation quote
 
-on your next project.
+            on your next project.
 
-</p>
+        </p>
 
-</div>
+    </div>
 
-<a class="btn" href="#quote-form">
+    <a class="btn" href="#quote-form">
 
-Request a Quote ↗
+        Request a Quote ↗
 
-</a>
+    </a>
 
 </section>
 
@@ -917,43 +942,93 @@ Request a Quote ↗
 
 <footer class="footer">
 
-<a href="index.html">
+    <a href="index.html">
 
-<img class="brand-logo" src="srt-logo.png" alt="SRT Advertising FZE logo">
+        <img class="brand-logo"
 
-</a>
+             src="srt-logo.png"
 
-<p>SMART · RELIABLE · TRANSFORMATIVE</p>
+             alt="SRT Advertising FZE logo">
 
-<p>
+    </a>
 
-<a href="mailto:info@srtadvertising.com">
+    <p>SMART · RELIABLE · TRANSFORMATIVE</p>
 
-info@srtadvertising.com
+    <p>
 
-</a>
+        <a href="mailto:info@srtadvertising.com">
 
-</p>
+            info@srtadvertising.com
 
-<p>
+        </a>
 
-<a href="tel:+971554790504">
+    </p>
 
-+971 55 479 0504
+    <p>
 
-</a>
+        <a href="tel:+971554790504">
 
-</p>
+            +971 55 479 0504
 
-<span>
+        </a>
 
-© <span id="year"></span> SRT Advertising FZE.
+    </p>
 
-</span>
+    <span>
+
+        © 2026 SRT Advertising FZE. All Rights Reserved.
+
+    </span>
 
 </footer>
 
-<script src="script.js"></script>
+<script>
+
+document.getElementById("quote-form").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    const name = formData.get("Name");
+
+    const company = formData.get("Company");
+
+    const email = formData.get("Email");
+
+    const phone = formData.get("Phone");
+
+    const service = formData.get("Service");
+
+    const details = formData.get("Project details");
+
+    const subject = encodeURIComponent("New Enquiry - SRT Advertising FZE");
+
+    const body = encodeURIComponent(
+
+        "Name: " + name + "\n" +
+
+        "Company: " + company + "\n" +
+
+        "Email: " + email + "\n" +
+
+        "Phone: " + phone + "\n" +
+
+        "Service: " + service + "\n\n" +
+
+        "Project Details:\n" + details
+
+    );
+
+    window.location.href =
+
+        "mailto:info@srtadvertising.com?subject=" +
+
+        subject + "&body=" + body;
+
+});
+
+</script>
 
 </body>
 
