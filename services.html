@@ -36,11 +36,13 @@ body {
 
 /* HEADER */
 
-header {
+.site-header {
 
-  padding: 15px 5%;
+  background: #FFFFFF;
 
   min-height: 110px;
+
+  padding: 12px 5%;
 
   display: flex;
 
@@ -48,17 +50,15 @@ header {
 
   justify-content: space-between;
 
-  flex-wrap: wrap;
+  gap: 30px;
 
-  gap: 20px;
-
-  background: white;
+  border-bottom: 1px solid #EEEEEE;
 
 }
 
-.logo img {
+.site-header .brand-logo {
 
-  width: 230px;
+  width: 260px;
 
   height: auto;
 
@@ -66,39 +66,64 @@ header {
 
 }
 
-nav {
+.site-header .nav {
 
   display: flex;
 
-  gap: 25px;
+  align-items: center;
 
-  flex-wrap: wrap;
+  gap: 30px;
 
 }
 
-nav a {
+.site-header .nav a {
+
+  color: #252525;
 
   text-decoration: none;
 
-  color: #123e2e;
-
-  font-weight: bold;
+  font-weight: 600;
 
   font-size: 15px;
 
-  padding: 8px 0;
+}
+
+.site-header .nav a:hover,
+
+.site-header .nav a.active {
+
+  color: var(--gold);
 
 }
 
-nav a:hover,
+.site-header .nav a.active {
 
-nav a.active {
+  border-bottom: 2px solid var(--gold);
 
-  color: #c99d43;
-
-  border-bottom: 3px solid #c99d43;
+  padding-bottom: 8px;
 
 }
+
+.site-header .nav .nav-cta {
+
+  background: var(--gold);
+
+  color: var(--dark);
+
+  padding: 12px 22px;
+
+  border-radius: 30px;
+
+}
+
+.site-header .nav .nav-cta:hover {
+
+  background: var(--green);
+
+  color: #FFFFFF;
+
+}
+
 
 /* HERO */
 
