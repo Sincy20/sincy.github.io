@@ -1,12 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 
 <html lang="en">
 
 <head>
 
-<meta charset="utf-8">
+<meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="description" content="Discover SRT Advertising FZE — Smart, Reliable and Transformative printing and advertising solutions in the UAE.">
 
@@ -18,113 +18,111 @@
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css">
-
 <style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
 
 :root {
 
-  --green: #104B37;
+    --green: #104B37;
 
-  --dark: #0B3829;
+    --dark: #0B3829;
 
-  --gold: #D8A653;
+    --gold: #D8A653;
 
-  --light: #F7F8F6;
+    --light: #F7F8F6;
 
-  --text: #183B2E;
-
-}
-
-/* HEADER */
-
-.site-header {
-
-  background: #FFFFFF;
-
-  min-height: 105px;
-
-  padding: 12px 5%;
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: space-between;
-
-  gap: 30px;
-
-  border-bottom: 1px solid #EEEEEE;
+    --text: #183B2E;
 
 }
 
-.site-header .brand-logo {
+body {
 
-  width: 230px;
-  max-width: 100%;
+    font-family: Arial, sans-serif;
 
+    color: var(--text);
 
-  height: auto;
-
-  display: block;
+    background: #fff;
 
 }
 
-.site-header .nav {
+/* HEADER - SAME AS HOME PAGE */
 
-  display: flex;
+header {
 
-  align-items: center;
+    min-height: 110px;
 
-  gap: 30px;
+    padding: 15px 5%;
 
-}
+    display: flex;
 
-.site-header .nav a {
+    justify-content: space-between;
 
-  color: #252525;
+    align-items: center;
 
-  text-decoration: none;
+    background: #fff;
 
-  font-weight: 600;
-
-  font-size: 15px;
+    gap: 25px;
 
 }
 
-.site-header .nav a:hover,
+.logo img {
 
-.site-header .nav a.active {
+    width: 250px;
 
-  color: var(--gold);
+    max-width: 100%;
 
-}
+    height: auto;
 
-.site-header .nav a.active {
-
-  border-bottom: 2px solid var(--gold);
-
-  padding-bottom: 8px;
+    display: block;
 
 }
 
-.site-header .nav .nav-cta {
+nav {
 
-  background: var(--gold);
+    display: flex;
 
-  color: var(--dark);
+    flex-wrap: wrap;
 
-  padding: 12px 22px;
-
-  border-radius: 30px;
+    gap: 30px;
 
 }
 
-.site-header .nav .nav-cta:hover {
+nav a {
 
-  background: var(--green);
+    text-decoration: none;
 
-  color: #FFFFFF;
+    color: #102d24;
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+    padding: 12px 0;
+
+}
+
+nav a:hover {
+
+    color: #c99a32;
+
+    border-bottom: 3px solid #c99a32;
+
+}
+
+nav a.active {
+
+    color: #c99a32;
+
+    border-bottom: 3px solid #c99a32;
 
 }
 
@@ -132,55 +130,55 @@
 
 .about-hero {
 
-  background: linear-gradient(120deg,#0B3829,#104B37);
+    background: linear-gradient(120deg,#0B3829,#104B37);
 
-  padding: 75px 7%;
+    padding: 75px 7%;
 
-  color: white;
+    color: white;
 
 }
 
 .eyebrow {
 
-  color: var(--gold);
+    color: var(--gold);
 
-  letter-spacing: 4px;
+    letter-spacing: 4px;
 
-  font-size: 13px;
+    font-size: 13px;
 
-  font-weight: 700;
+    font-weight: 700;
 
 }
 
 .about-hero h1 {
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: clamp(42px,6vw,65px);
+    font-size: clamp(42px,6vw,65px);
 
-  line-height: 1.1;
+    line-height: 1.1;
 
-  margin: 18px 0;
+    margin: 18px 0;
 
 }
 
 .about-hero h1 em {
 
-  color: var(--gold);
+    color: var(--gold);
 
-  font-style: normal;
+    font-style: normal;
 
 }
 
 .about-hero p {
 
-  max-width: 680px;
+    max-width: 680px;
 
-  font-size: 17px;
+    font-size: 17px;
 
-  color: #E5EEE8;
+    color: #E5EEE8;
 
-  line-height: 1.8;
+    line-height: 1.8;
 
 }
 
@@ -188,181 +186,181 @@
 
 .about-section {
 
-  max-width: 1200px;
+    max-width: 1200px;
 
-  margin: auto;
+    margin: auto;
 
-  padding: 75px 30px;
+    padding: 75px 30px;
 
 }
 
 .about-grid {
 
-  display: grid;
+    display: grid;
 
-  grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
 
-  gap: 55px;
+    gap: 55px;
 
-  align-items: center;
+    align-items: center;
 
 }
 
 .about-text h2 {
 
-  color: var(--green);
+    color: var(--green);
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: 40px;
+    font-size: 40px;
 
-  line-height: 1.2;
+    line-height: 1.2;
 
-  margin: 15px 0;
+    margin: 15px 0;
 
 }
 
 .about-text h2 em {
 
-  color: var(--gold);
+    color: var(--gold);
 
-  font-style: normal;
+    font-style: normal;
 
 }
 
 .about-text p {
 
-  color: #68756E;
+    color: #68756E;
 
-  font-size: 16px;
+    font-size: 16px;
 
-  line-height: 1.9;
+    line-height: 1.9;
 
-  margin-bottom: 16px;
+    margin-bottom: 16px;
 
 }
 
 .about-image {
 
-  position: relative;
+    position: relative;
 
 }
 
 .about-image img {
 
-  width: 100%;
+    width: 100%;
 
-  height: 390px;
+    height: 390px;
 
-  object-fit: cover;
+    object-fit: cover;
 
-  display: block;
+    display: block;
 
-  border-radius: 12px;
+    border-radius: 12px;
 
 }
 
 .image-caption {
 
-  position: absolute;
+    position: absolute;
 
-  bottom: 18px;
+    bottom: 18px;
 
-  left: 18px;
+    left: 18px;
 
-  right: 18px;
+    right: 18px;
 
-  background: rgba(11,56,41,.92);
+    background: rgba(11,56,41,.92);
 
-  color: white;
+    color: white;
 
-  padding: 15px 18px;
+    padding: 15px 18px;
 
-  border-left: 4px solid var(--gold);
+    border-left: 4px solid var(--gold);
 
-  border-radius: 4px;
+    border-radius: 4px;
 
 }
 
 .image-caption strong {
 
-  color: var(--gold);
+    color: var(--gold);
 
-  display: block;
+    display: block;
 
-  letter-spacing: 2px;
+    letter-spacing: 2px;
 
-  font-size: 13px;
+    font-size: 13px;
 
 }
 
-/* SRT BRAND VALUES */
+/* BRAND VALUES */
 
 .tagline-section {
 
-  background: var(--light);
+    background: var(--light);
 
-  text-align: center;
+    text-align: center;
 
-  padding: 65px 20px;
+    padding: 65px 20px;
 
 }
 
 .tagline-section h2 {
 
-  color: var(--green);
+    color: var(--green);
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: 36px;
+    font-size: 36px;
 
-  margin: 12px 0 35px;
+    margin: 12px 0 35px;
 
 }
 
 .values {
 
-  max-width: 1000px;
+    max-width: 1000px;
 
-  margin: auto;
+    margin: auto;
 
-  display: grid;
+    display: grid;
 
-  grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
 
-  gap: 25px;
+    gap: 25px;
 
 }
 
 .value {
 
-  padding: 28px 22px;
+    padding: 28px 22px;
 
-  background: white;
+    background: white;
 
-  border-radius: 12px;
+    border-radius: 12px;
 
-  border-bottom: 3px solid var(--gold);
+    border-bottom: 3px solid var(--gold);
 
 }
 
 .value h3 {
 
-  color: var(--green);
+    color: var(--green);
 
-  font-size: 24px;
+    font-size: 24px;
 
-  margin-bottom: 12px;
+    margin-bottom: 12px;
 
 }
 
 .value p {
 
-  color: #68756E;
+    color: #68756E;
 
-  font-size: 14px;
+    font-size: 14px;
 
-  line-height: 1.7;
+    line-height: 1.7;
 
 }
 
@@ -370,37 +368,37 @@
 
 .what-we-do {
 
-  max-width: 1150px;
+    max-width: 1150px;
 
-  margin: auto;
+    margin: auto;
 
-  padding: 70px 25px;
+    padding: 70px 25px;
 
-  text-align: center;
+    text-align: center;
 
 }
 
 .what-we-do h2 {
 
-  color: var(--green);
+    color: var(--green);
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: 36px;
+    font-size: 36px;
 
-  margin: 12px 0;
+    margin: 12px 0;
 
 }
 
 .what-we-do > p {
 
-  color: #68756E;
+    color: #68756E;
 
-  max-width: 750px;
+    max-width: 750px;
 
-  margin: auto;
+    margin: auto;
 
-  line-height: 1.8;
+    line-height: 1.8;
 
 }
 
@@ -408,57 +406,57 @@
 
 .about-cta {
 
-  margin: 0 4% 55px;
+    margin: 0 4% 55px;
 
-  padding: 45px 6%;
+    padding: 45px 6%;
 
-  border-radius: 14px;
+    border-radius: 14px;
 
-  background: linear-gradient(120deg,#0B3829,#104B37);
+    background: linear-gradient(120deg,#0B3829,#104B37);
 
-  color: white;
+    color: white;
 
-  display: flex;
+    display: flex;
 
-  justify-content: space-between;
+    justify-content: space-between;
 
-  align-items: center;
+    align-items: center;
 
-  gap: 25px;
+    gap: 25px;
 
-  flex-wrap: wrap;
+    flex-wrap: wrap;
 
 }
 
 .about-cta h2 {
 
-  font-family: 'Manrope',sans-serif;
+    font-family: 'Manrope',sans-serif;
 
-  font-size: 32px;
+    font-size: 32px;
 
-  margin: 10px 0;
+    margin: 10px 0;
 
 }
 
 .about-cta p {
 
-  color: #E5EEE8;
+    color: #E5EEE8;
 
 }
 
 .about-cta a {
 
-  background: var(--gold);
+    background: var(--gold);
 
-  color: var(--dark);
+    color: var(--dark);
 
-  padding: 14px 25px;
+    padding: 14px 25px;
 
-  border-radius: 30px;
+    border-radius: 30px;
 
-  text-decoration: none;
+    text-decoration: none;
 
-  font-weight: 700;
+    font-weight: 700;
 
 }
 
@@ -466,143 +464,141 @@
 
 .footer {
 
-  background: #08291E;
+    background: #08291E;
 
-  color: white;
+    color: white;
 
-  text-align: center;
+    text-align: center;
 
-  padding: 35px 20px;
+    padding: 35px 20px;
 
 }
 
 .footer .brand-logo {
 
-  width: 175px;
+    width: 175px;
 
-  height: auto;
+    height: auto;
 
-  margin-bottom: 15px;
+    margin-bottom: 15px;
 
 }
 
 .footer p {
 
-  color: var(--gold);
+    color: var(--gold);
 
-  font-size: 12px;
+    font-size: 12px;
 
-  letter-spacing: 2px;
+    letter-spacing: 2px;
 
-  margin: 8px 0;
+    margin: 8px 0;
 
 }
 
 .footer a {
 
-  color: white;
+    color: white;
 
-  text-decoration: none;
+    text-decoration: none;
 
 }
 
 .footer span {
 
-  font-size: 13px;
+    font-size: 13px;
 
 }
 
 /* RESPONSIVE */
 
-@media(max-width:850px) {
+@media (max-width: 900px) {
 
-  .site-header {
+    header {
 
-    flex-wrap: wrap;
+        flex-direction: column;
 
-  }
+    }
 
-  .site-header .nav {
+    nav {
 
-    flex-wrap: wrap;
+        justify-content: center;
 
-    justify-content: center;
+        gap: 18px;
 
-    gap: 15px;
+    }
 
-  }
+    .about-grid {
 
-  .about-grid {
+        grid-template-columns: 1fr;
 
-    grid-template-columns: 1fr;
+        gap: 35px;
 
-    gap: 35px;
-
-  }
+    }
 
 }
 
-@media(max-width:520px) {
+@media (max-width: 550px) {
 
-  .site-header .brand-logo {
+    .logo img {
 
-    width: 190px;
+        width: 200px;
 
-  }
+    }
 
-  .site-header .nav {
+    nav {
 
-    gap: 12px;
+        gap: 12px;
 
-  }
+    }
 
-  .site-header .nav a {
+    nav a {
 
-    font-size: 12px;
+        font-size: 13px;
 
-  }
+    }
 
-  .about-hero {
+    .about-hero {
 
-    padding: 50px 6%;
+        padding: 50px 6%;
 
-  }
+    }
 
-  .about-section {
+    .about-section {
 
-    padding: 50px 20px;
+        padding: 50px 20px;
 
-  }
+    }
 
-  .about-text h2 {
+    .about-text h2 {
 
-    font-size: 32px;
+        font-size: 32px;
 
-  }
+    }
 
-  .about-image img {
+    .about-image img {
 
-    height: 270px;
+        height: 270px;
 
-  }
+    }
 
-  .values {
+    .values {
 
-    grid-template-columns: 1fr;
+        grid-template-columns: 1fr;
 
-  }
+    }
 
-  .tagline-section h2 {
+    .tagline-section h2 {
 
-    font-size: 29px;
+        font-size: 29px;
 
-  }
+    }
 
-  .about-cta h2 {
+    .about-cta h2 {
 
-    font-size: 27px;
+        font-size: 27px;
 
-  }
+    }
 
 }
 
@@ -614,37 +610,27 @@
 
 <!-- HEADER -->
 
-<header class="site-header">
+<header>
 
-<a href="index.html" aria-label="SRT Advertising home">
+    <a class="logo" href="index.html">
 
-<img class="brand-logo" src="srt-logo.png" alt="SRT Advertising FZE">
+        <img src="srt-logo.png" alt="SRT Advertising FZE">
 
-</a>
+    </a>
 
-<button class="menu-toggle"
+    <nav>
 
-aria-label="Toggle navigation"
+        <a href="index.html">Home</a>
 
-aria-expanded="false">☰</button>
+        <a href="about.html" class="active">About</a>
 
-<nav class="nav">
+        <a href="services.html">Services</a>
 
-<a href="index.html">Home</a>
+        <a href="products.html">Products</a>
 
-<a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
 
-<a href="services.html">Services</a>
-
-<a href="products.html">Products</a>
-
-
-
-<a href="contact.html">Contact</a>
-
-<a href="contact.html" class="nav-cta">Get a Quote ↗</a>
-
-</nav>
+    </nav>
 
 </header>
 
@@ -654,27 +640,27 @@ aria-expanded="false">☰</button>
 
 <section class="about-hero">
 
-<div class="eyebrow">WHO WE ARE</div>
+    <div class="eyebrow">WHO WE ARE</div>
 
-<h1>
+    <h1>
 
-Creative Ideas.<br>
+        Creative Ideas.<br>
 
-<em>Reliable Solutions.</em>
+        <em>Reliable Solutions.</em>
 
-</h1>
+    </h1>
 
-<p>
+    <p>
 
-At SRT Advertising FZE, we bring creativity,
+        At SRT Advertising FZE, we bring creativity,
 
-quality and innovation together to deliver
+        quality and innovation together to deliver
 
-effective printing and advertising solutions
+        effective printing and advertising solutions
 
-that help businesses stand out.
+        that help businesses stand out.
 
-</p>
+    </p>
 
 </section>
 
@@ -682,71 +668,71 @@ that help businesses stand out.
 
 <section class="about-section">
 
-<div class="about-grid">
+    <div class="about-grid">
 
-<div class="about-text">
+        <div class="about-text">
 
-<div class="eyebrow">ABOUT SRT</div>
+            <div class="eyebrow">ABOUT SRT</div>
 
-<h2>
+            <h2>
 
-Your Partner in<br>
+                Your Partner in<br>
 
-<em>Printing & Advertising.</em>
+                <em>Printing & Advertising.</em>
 
-</h2>
+            </h2>
 
-<p>
+            <p>
 
-SRT Advertising FZE is a printing and advertising
+                SRT Advertising FZE is a printing and advertising
 
-company based in Umm Al Quwain, UAE, providing
+                company based in Umm Al Quwain, UAE, providing
 
-creative and customised solutions for businesses.
+                creative and customised solutions for businesses.
 
-</p>
+            </p>
 
-<p>
+            <p>
 
-From professional printing and signage to branding
+                From professional printing and signage to branding
 
-and promotional products, we focus on delivering
+                and promotional products, we focus on delivering
 
-quality work, dependable service and solutions
+                quality work, dependable service and solutions
 
-that bring our customers' ideas to life.
+                that bring our customers' ideas to life.
 
-</p>
+            </p>
 
-<p>
+            <p>
 
-We believe every brand deserves to make a strong
+                We believe every brand deserves to make a strong
 
-impression. Our commitment is to understand each
+                impression. Our commitment is to understand each
 
-customer's needs and turn their vision into reality.
+                customer's needs and turn their vision into reality.
 
-</p>
+            </p>
 
-</div>
+        </div>
 
-<div class="about-image">
+        <div class="about-image">
 
-<img src="rollup and signage.jpeg"
+            <img src="rollup and signage.jpeg"
 
-alt="SRT Advertising printing and signage work">
+                 alt="SRT Advertising printing and signage work">
 
-<div class="image-caption">
+            <div class="image-caption">
 
-<strong>SRT ADVERTISING FZE</strong>
+                <strong>SRT ADVERTISING FZE</strong>
 
-Creative Printing & Advertising Solutions
+                Creative Printing & Advertising Solutions
 
-</div>
+            </div>
 
-</div>
+        </div>
 
-</div>
+    </div>
 
 </section>
 
@@ -754,55 +740,55 @@ Creative Printing & Advertising Solutions
 
 <section class="tagline-section">
 
-<div class="eyebrow">WHAT SRT STANDS FOR</div>
+    <div class="eyebrow">WHAT SRT STANDS FOR</div>
 
-<h2>Our Promise. Our Identity.</h2>
+    <h2>Our Promise. Our Identity.</h2>
 
-<div class="values">
+    <div class="values">
 
-<div class="value">
+        <div class="value">
 
-<h3>SMART</h3>
+            <h3>SMART</h3>
 
-<p>
+            <p>
 
-Creative thinking and practical solutions
+                Creative thinking and practical solutions
 
-that meet the changing needs of businesses.
+                that meet the changing needs of businesses.
 
-</p>
+            </p>
 
-</div>
+        </div>
 
-<div class="value">
+        <div class="value">
 
-<h3>RELIABLE</h3>
+            <h3>RELIABLE</h3>
 
-<p>
+            <p>
 
-Dependable service, consistent quality
+                Dependable service, consistent quality
 
-and a commitment to our customers.
+                and a commitment to our customers.
 
-</p>
+            </p>
 
-</div>
+        </div>
 
-<div class="value">
+        <div class="value">
 
-<h3>TRANSFORMATIVE</h3>
+            <h3>TRANSFORMATIVE</h3>
 
-<p>
+            <p>
 
-Turning ideas into impactful designs,
+                Turning ideas into impactful designs,
 
-strong brands and meaningful experiences.
+                strong brands and meaningful experiences.
 
-</p>
+            </p>
 
-</div>
+        </div>
 
-</div>
+    </div>
 
 </section>
 
@@ -810,23 +796,23 @@ strong brands and meaningful experiences.
 
 <section class="what-we-do">
 
-<div class="eyebrow">OUR APPROACH</div>
+    <div class="eyebrow">OUR APPROACH</div>
 
-<h2>More Than Just Printing</h2>
+    <h2>More Than Just Printing</h2>
 
-<p>
+    <p>
 
-We combine design, printing, signage and promotional
+        We combine design, printing, signage and promotional
 
-solutions to help businesses communicate their brand
+        solutions to help businesses communicate their brand
 
-with confidence. From an individual print requirement
+        with confidence. From an individual print requirement
 
-to complete advertising projects, SRT is committed
+        to complete advertising projects, SRT is committed
 
-to making every project count.
+        to making every project count.
 
-</p>
+    </p>
 
 </section>
 
@@ -834,17 +820,17 @@ to making every project count.
 
 <section class="about-cta">
 
-<div>
+    <div>
 
-<div class="eyebrow">LET'S WORK TOGETHER</div>
+        <div class="eyebrow">LET'S WORK TOGETHER</div>
 
-<h2>Have an Idea? Let's Make It Happen.</h2>
+        <h2>Have an Idea? Let's Make It Happen.</h2>
 
-<p>Talk to our team about your next project.</p>
+        <p>Talk to our team about your next project.</p>
 
-</div>
+    </div>
 
-<a href="contact.html">Get in Touch ↗</a>
+    <a href="contact.html">Get in Touch ↗</a>
 
 </section>
 
@@ -854,43 +840,45 @@ to making every project count.
 
 <footer class="footer">
 
-<a href="index.html">
+    <a href="index.html">
 
-<img class="brand-logo" src="srt-logo.png" alt="SRT Advertising FZE">
+        <img class="brand-logo"
 
-</a>
+             src="srt-logo.png"
 
-<p>SMART · RELIABLE · TRANSFORMATIVE</p>
+             alt="SRT Advertising FZE">
 
-<p>
+    </a>
 
-<a href="mailto:info@srtadvertising.com">
+    <p>SMART · RELIABLE · TRANSFORMATIVE</p>
 
-info@srtadvertising.com
+    <p>
 
-</a>
+        <a href="mailto:info@srtadvertising.com">
 
-</p>
+            info@srtadvertising.com
 
-<p>
+        </a>
 
-<a href="tel:+971554790504">
+    </p>
 
-+971 55 479 0504
+    <p>
 
-</a>
+        <a href="tel:+971554790504">
 
-</p>
+            +971 55 479 0504
 
-<span>
+        </a>
 
-© <span id="year"></span> SRT Advertising FZE.
+    </p>
 
-</span>
+    <span>
+
+        © 2026 SRT Advertising FZE. All Rights Reserved.
+
+    </span>
 
 </footer>
-
-<script src="script.js"></script>
 
 </body>
 
